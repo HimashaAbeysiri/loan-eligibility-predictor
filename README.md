@@ -8,6 +8,10 @@ The project uses a trained Machine Learning model with a Streamlit interface whe
 
 https://loan-eligibility-predictor-fwgqkwbffe6hxdsvezhazf.streamlit.app/
 
+## 📸 Application Screenshot
+
+![Loan Eligibility Predictor](app_screenshot.png)
+
 ## 📌 Project Features
 
 * Predicts loan approval eligibility
